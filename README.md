@@ -45,3 +45,11 @@ Para trocar uma foto, substitua o arquivo mantendo o nome. O CRM entra em `CONFI
 O site divulga o atendimento por telemedicina com foco na saúde da mulher: selo e botão na abertura, seção própria (`#telemedicina`) e botões de contato. Os textos da seção foram escritos por nós a partir dos textos da doutora (escuta cuidadosa, avaliação individualizada, rotina corrida) e precisam da aprovação dela. Confirmado pelo cliente: atende todo o Brasil, só por telemedicina. Falta saber qual plataforma usa e como funciona o agendamento.
 
 Atenção: a publicidade médica de telemedicina costuma exigir nome completo, CRM/UF e RQE (se houver) no material. Hoje o site está sem CRM por decisão do cliente; vale revisar isso com a doutora.
+
+## Página do curso (Jornada da Libido Plena)
+
+Fica em `libido-plena/` (endereço `/libido-plena/`). Os dados do site inteiro agora ficam em `config.js`.
+
+Para abrir as vendas: confirme que o produto está **ativo** na Greenn e, em `config.js`, mude `curso.vendasAbertas` para `true` (preencha `preco` e `parcelas` se quiser mostrar o valor). Enquanto for `false`, os botões mostram "Inscrições em breve" e não levam ao checkout.
+
+Pendências: preço; aprovação da doutora nos textos (as frases do bloco "Você se reconhece" são nossas, baseadas nos sinais que ela listou); conferir o vídeo da Aula 4 na Greenn Club.

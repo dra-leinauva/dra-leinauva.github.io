@@ -1,0 +1,134 @@
+/* Página do curso: mesma estrutura do site, nas cores da capa (vinho, rosado e dourado) */
+body.curso {
+  --noite: #2A0A19;
+  --noite-2: #45102A;
+  --ameixa: #6E1A40;
+  --porcelana: #FBF5F3;
+  --linho: #F3E2E0;
+  --argila: #C98B93;
+  --tinta: #33121F;
+  --suave: #62404E;
+  --claro-suave: #E3C8D1;
+}
+
+.curso .hero {
+  background:
+    radial-gradient(70% 60% at 85% 90%, rgba(184, 146, 74, 0.22), transparent 70%),
+    linear-gradient(180deg, var(--noite) 0%, #3D0E25 100%);
+}
+.curso .topo.rolou { background: rgba(42, 10, 25, 0.95); }
+.curso .sinais { background: linear-gradient(180deg, #3D0E25 0%, var(--noite-2) 100%); }
+
+.curso .hero h1 { max-width: 9ch; font-size: clamp(3.4rem, 10vw, 7rem); line-height: 0.98; }
+.hero-promessa {
+  max-width: 22ch;
+  margin: 1.75rem 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+  line-height: 1.2;
+  color: var(--ouro-claro);
+}
+.curso .hero-texto { margin-top: 1.25rem; }
+.curso .hero-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; margin-top: 2.25rem; }
+.ver-aulas { font-weight: 500; text-underline-offset: 0.35em; }
+.curso .hero-foto img { aspect-ratio: 4 / 5; object-position: 50% 25%; }
+
+/* Botão fechado: inscrições ainda não abertas */
+.botao[aria-disabled="true"] { cursor: default; background: transparent; border: 1px solid var(--ouro-claro); color: var(--ouro-claro); }
+.botao[aria-disabled="true"]:hover { background: transparent; }
+.aulas .botao[aria-disabled="true"] { border-color: var(--ameixa); color: var(--ameixa); }
+
+.frases li { font-family: var(--serif); font-style: italic; font-size: 1.4rem; line-height: 1.3; }
+
+@media (min-width: 900px) { .areas.pilares { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; } }
+@media (min-width: 640px) and (max-width: 899px) { .areas.pilares { grid-template-columns: 1fr; } }
+
+/* As aulas, numeradas porque são uma sequência */
+.aulas { padding-block: var(--respiro); background: var(--linho); }
+.aulas-grade { display: grid; gap: 3rem; }
+.aulas h2, .duvidas h2 { margin-bottom: 1.25rem; font-size: clamp(2.4rem, 5vw, 3.7rem); color: var(--ameixa); max-width: 12ch; }
+.aulas p { max-width: 28rem; margin-bottom: 2rem; }
+.lista-aulas { margin: 0; padding: 0; list-style: none; counter-reset: aula; border-top: 1px solid rgba(110, 26, 64, 0.25); }
+.lista-aulas li {
+  counter-increment: aula;
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(110, 26, 64, 0.25);
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.35rem, 2.6vw, 1.65rem);
+  line-height: 1.25;
+}
+.lista-aulas li::before {
+  content: counter(aula);
+  flex: none;
+  min-width: 2rem;
+  font-style: italic;
+  color: #8A6A2C;
+}
+.lista-aulas small { margin-left: auto; font-family: var(--sans); font-weight: 400; font-size: 0.9rem; color: var(--suave); white-space: nowrap; }
+@media (min-width: 900px) {
+  .aulas-grade { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 5rem; }
+  .aulas-grade > div { position: sticky; top: 6rem; align-self: start; }
+}
+
+.retrato-img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: 2px; }
+
+/* Oferta */
+.oferta {
+  padding-block: var(--respiro);
+  background:
+    radial-gradient(60% 60% at 80% 30%, rgba(201, 139, 147, 0.22), transparent 70%),
+    linear-gradient(180deg, var(--noite-2) 0%, var(--noite) 100%);
+  color: var(--claro);
+}
+.oferta-grade { display: grid; gap: 3rem; align-items: center; }
+.oferta img { width: min(100%, 20rem); height: auto; margin-inline: auto; border-radius: 2px; box-shadow: 0 36px 70px -30px rgba(0, 0, 0, 0.8); }
+.oferta h2 { max-width: 16ch; margin-bottom: 2rem; font-size: clamp(2.3rem, 5vw, 3.6rem); }
+.inclui { margin: 0 0 2rem; padding: 0; list-style: none; border-top: 1px solid rgba(243, 236, 241, 0.2); max-width: 34rem; }
+.inclui li { padding: 0.9rem 0; border-bottom: 1px solid rgba(243, 236, 241, 0.2); }
+.preco { margin-bottom: 1.5rem; }
+.preco strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 3rem; line-height: 1.1; color: var(--ouro-claro); }
+.aviso-compra { margin: 1rem 0 0; font-size: 0.95rem; color: var(--claro-suave); }
+@media (min-width: 860px) { .oferta-grade { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4.5rem; } }
+
+/* Dúvidas */
+.duvidas { padding-block: var(--respiro); }
+.duvidas-grade { display: grid; gap: 2rem; }
+.duvidas details { border-bottom: 1px solid rgba(110, 26, 64, 0.25); }
+.duvidas summary { cursor: pointer; padding: 1.25rem 0; font-family: var(--serif); font-weight: 600; font-size: 1.5rem; line-height: 1.25; color: var(--ameixa); }
+.duvidas details p { max-width: 40rem; }
+@media (min-width: 900px) { .duvidas-grade { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 5rem; } }
+
+.rodape a { text-underline-offset: 0.3em; }
+
+/* Barra de compra fixa no celular, depois da abertura */
+.barra-compra {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem var(--gutter) calc(0.7rem + env(safe-area-inset-bottom));
+  background: rgba(42, 10, 25, 0.96);
+  border-top: 1px solid rgba(217, 188, 132, 0.4);
+  color: var(--claro);
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.15;
+  transform: translateY(110%);
+  visibility: hidden;
+  transition: transform 0.3s, visibility 0.3s;
+}
+.barra-compra.visivel { transform: none; visibility: visible; }
+.barra-compra .botao { min-height: 2.75rem; padding: 0.5rem 1rem; font-family: var(--sans); font-size: 0.95rem; white-space: nowrap; }
+@media (min-width: 900px) { .barra-compra { display: none; } }
+@media (max-width: 899px) { .curso .rodape { padding-bottom: 6rem; } }
+@media (prefers-reduced-motion: reduce) { .barra-compra { transition: none; } }
+
+@media (min-width: 760px) { .curso .rodape-linha { grid-template-columns: auto auto 1fr; } .curso .rodape-aviso { text-align: right; } }
