@@ -7,7 +7,7 @@ const CONFIG = {
   crm: "Registro Médico 37272-MD",   // número e estado, e o RQE se houver. Ex.: "CRM-MS 12345"
 
   curso: {
-    vendasAbertas: false,   // mude para true SÓ quando o produto estiver ativo na Greenn
+    vendasAbertas: true,    // false = botões mostram "Inscrições em breve" e não levam ao checkout
     checkout: "https://payfast.greenn.com.br/epcuqtr",
     preco: "",              // ex.: "R$ 197,00"
     parcelas: ""            // ex.: "ou 12x de R$ 19,70"

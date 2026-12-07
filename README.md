@@ -50,6 +50,6 @@ Atenção: a publicidade médica de telemedicina costuma exigir nome completo, C
 
 Fica em `libido-plena/` (endereço `/libido-plena/`). Os dados do site inteiro agora ficam em `config.js`.
 
-Para abrir as vendas: confirme que o produto está **ativo** na Greenn e, em `config.js`, mude `curso.vendasAbertas` para `true` (preencha `preco` e `parcelas` se quiser mostrar o valor). Enquanto for `false`, os botões mostram "Inscrições em breve" e não levam ao checkout.
+Os botões estão **ligados** (`curso.vendasAbertas: true` em `config.js`), a pedido do cliente, antes de o produto ser ativado na Greenn: até lá o checkout mostra "produto não disponível". Para desligar, mude para `false`. Preencha `preco` e `parcelas` para mostrar o valor.
 
 Pendências: preço; aprovação da doutora nos textos (as frases do bloco "Você se reconhece" são nossas, baseadas nos sinais que ela listou); conferir o vídeo da Aula 4 na Greenn Club.
