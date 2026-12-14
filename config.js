@@ -9,7 +9,7 @@ const CONFIG = {
   curso: {
     vendasAbertas: true,    // false = botões mostram "Inscrições em breve" e não levam ao checkout
     checkout: "https://payfast.greenn.com.br/epcuqtr",
-    preco: "",              // ex.: "R$ 197,00"
-    parcelas: ""            // ex.: "ou 12x de R$ 19,70"
+    preco: "R$ 99,90",
+    parcelas: "ou 12x de R$ 10,27"
   }
 };

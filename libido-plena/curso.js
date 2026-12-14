@@ -8,6 +8,8 @@
       a.href = curso.checkout;
       a.textContent = a.closest(".barra-compra") ? "Quero o curso" : "Quero começar minha jornada";
     } else {
+      a.href = "#oferta";
+      a.textContent = "Inscrições em breve";
       a.setAttribute("aria-disabled", "true");
     }
   });
@@ -20,6 +22,11 @@
       preco.querySelector("span").textContent = curso.parcelas;
       preco.hidden = false;
     }
+  }
+
+  if (!aberto) {
+    document.querySelector("[data-aviso]").textContent = "As inscrições ainda não estão abertas.";
+    document.querySelector("[data-preco]").hidden = true;
   }
 
   if (CONFIG.crm) {
