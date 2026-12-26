@@ -54,10 +54,10 @@ Vendas abertas: R$ 99,90 (ou 12x de R$ 10,27), mesmo valor da Greenn. Para fecha
 
 Pendências: aprovação da doutora nos textos (as frases do bloco "Você se reconhece" são nossas, baseadas nos sinais que ela listou); conferir o vídeo da Aula 4 na Greenn Club.
 
-## Variações da página do curso (teste A/B)
+## Página do curso e variações
 
-- Controle: `/libido-plena/` (a página original).
-- V1: `/libido-plena/v1/` (verde, copy racional e de autoridade médica, fonte própria hospedada).
-- V2: `/libido-plena/v2/` (azul-noite e rosé, copy emocional em "carta da doutora", só fontes do sistema).
+- Principal: `/libido-plena/` agora é a antiga V1 (verde, copy de autoridade médica, fonte própria, CSS/JS embutidos). A página anterior (vinho) está no histórico do git (commit "Publica o preço (R$ 99,90) e a nova capa do curso" e seguintes).
+- `/libido-plena/v1/`: cópia idêntica da principal, mantida para os links que já foram passados. Se mudar preço ou texto, altere nos dois arquivos.
+- `/libido-plena/v2/`: variação emocional (azul-noite e rosé, só fontes do sistema). Não está em uso e tem `noindex`.
 
-Cada variação é um único arquivo HTML com CSS e JS embutidos (menos pedidos = carrega mais rápido, que é o que sobe o connect rate). Imagens em `libido-plena/img/` (WebP leve), fonte em `libido-plena/fonts/`. As duas têm `noindex`, o Pixel logo no topo e eventos `ViewContent` (oferta na tela) e `InitiateCheckout` (clique no botão). Preço e checkout estão escritos direto no HTML de cada uma: se mudarem, troque nos dois arquivos. UTMs da URL são repassadas ao checkout.
+Cada página é um único HTML com CSS e JS embutidos (menos pedidos = carrega mais rápido, que é o que sobe o connect rate). Imagens em `libido-plena/img/` (WebP leve), fonte em `libido-plena/fonts/`. O Pixel fica no topo e envia `ViewContent` (oferta na tela) e `InitiateCheckout` (clique no botão). Preço e checkout estão escritos direto no HTML. UTMs da URL são repassados ao checkout.
