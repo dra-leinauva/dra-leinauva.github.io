@@ -53,3 +53,11 @@ Fica em `libido-plena/` (endereço `/libido-plena/`). Os dados do site inteiro a
 Vendas abertas: R$ 99,90 (ou 12x de R$ 10,27), mesmo valor da Greenn. Para fechar as inscrições, mude `curso.vendasAbertas` para `false` em `config.js`. O preço aparece no HTML e no `config.js`: mude nos dois.
 
 Pendências: aprovação da doutora nos textos (as frases do bloco "Você se reconhece" são nossas, baseadas nos sinais que ela listou); conferir o vídeo da Aula 4 na Greenn Club.
+
+## Variações da página do curso (teste A/B)
+
+- Controle: `/libido-plena/` (a página original).
+- V1: `/libido-plena/v1/` (verde, copy racional e de autoridade médica, fonte própria hospedada).
+- V2: `/libido-plena/v2/` (azul-noite e rosé, copy emocional em "carta da doutora", só fontes do sistema).
+
+Cada variação é um único arquivo HTML com CSS e JS embutidos (menos pedidos = carrega mais rápido, que é o que sobe o connect rate). Imagens em `libido-plena/img/` (WebP leve), fonte em `libido-plena/fonts/`. As duas têm `noindex`, o Pixel logo no topo e eventos `ViewContent` (oferta na tela) e `InitiateCheckout` (clique no botão). Preço e checkout estão escritos direto no HTML de cada uma: se mudarem, troque nos dois arquivos. UTMs da URL são repassadas ao checkout.
